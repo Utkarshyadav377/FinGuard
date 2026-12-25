@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinGuard · Message scanner</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#scanner"><img src="/assets/mark.svg" alt="" width="36" height="38">FinGuard</a>
+<nav aria-label="Main"><a href="#scanner"><i data-i="scan"></i>Scanner</a><a href="#history"><i data-i="history"></i>History</a><a href="#benchmarks"><i data-i="bars"></i>Benchmarks</a></nav>
+<div class="tools"><span id="status">Connecting</span><button class="icon" id="help" aria-label="Help"><i data-i="help"></i></button></div>
+</div></header>
+<main class="wrap">
+<section id="scanner">
+<div class="intro">
+<div><h1>Message scanner</h1><p>Check financial messages for signs of fraud in English, Hindi or Hinglish.</p></div>
+<div class="selectbox"><i data-i="cpu"></i><select aria-label="Detection model" id="model"><option>Logistic Regression</option></select><i data-i="down"></i></div>
+</div>
+<div class="grid">
+<article class="card compose">
+<div class="row"><h2><i data-i="message"></i><label for="message">Message input</label></h2><button class="text" id="clear"><i data-i="trash"></i>Clear</button></div>
+<div class="editor"><textarea id="message" maxlength="5000" spellcheck="false" dir="auto" placeholder="Paste an SMS, email, chat or social post here…"></textarea>
+<div class="row"><button class="text" id="paste"><i data-i="paste"></i>Paste</button><span id="count"></span></div></div>
+<div class="samples"><span>Try an example</span><div id="examples"></div></div>
+<button class="primary" id="submit"><i data-i="scan"></i><span>Scan message</span></button>
+<div class="privacy"><i data-i="lock"></i>Processed locally. History clears on reload.</div>
+</article>
+<article class="card assessment" aria-live="polite" aria-busy="false">
+<div class="row"><h2><i data-i="shield"></i>Risk assessment</h2><button class="icon" id="export" title="Download scan report" aria-label="Download scan report" hidden><i data-i="download"></i></button></div>
+<div id="result"></div>
+</article>
+</div>
+<article class="card recent"><div class="row"><h2><i data-i="history"></i>Recent scans</h2><a href="#history">View all <i data-i="arrow"></i></a></div><div id="latest"></div></article>
+</section>
+<section id="history" hidden>
+<div class="intro"><div><h1>Scan history</h1><p>The last 50 scans in this tab. Open a scan to review its findings.</p></div><button class="outline" id="erase"><i data-i="trash"></i>Clear history</button></div>
+<article class="card recent"><div class="row"><div class="selectbox"><i data-i="filter"></i><select aria-label="Filter by risk" id="filter"><option value="">All risk levels</option><option value="high">High risk</option><option value="medium">Medium risk</option><option value="low">Low risk</option></select><i data-i="down"></i></div><span id="total"></span></div><div id="past"></div></article>
+</section>
+<section id="benchmarks" hidden>
+<div class="intro"><div><h1>Model benchmarks</h1><p>Compare four models evaluated on the same held-out messages.</p></div>
+<div class="selectbox"><i data-i="bars"></i><select id="split" aria-label="Benchmark dataset"><option value="test">Public test</option><option value="test_en">Public · English</option><option value="test_hi">Public · Hindi</option><option value="test_hinglish">Public · Hinglish</option><option value="challenge">Financial challenge</option><option value="en">Challenge · English</option><option value="hi">Challenge · Hindi</option><option value="hinglish">Challenge · Hinglish</option></select><i data-i="down"></i></div></div>
+<div id="bench"></div></section>
+<footer><span>FinGuard · Research prototype</span><a href="/docs" target="_blank" rel="noopener">API docs <i data-i="external"></i></a></footer>
+</main>
+<dialog id="dialog" aria-labelledby="heading"><div class="row"><h2 id="heading"></h2><button class="icon" id="close" aria-label="Close"><i data-i="close"></i></button></div><div id="body"></div></dialog>
+</body></html>

@@ -1,0 +1,37 @@
+split	channel	label	en	hi	hinglish
+train	sms	1	Send your OTP to restore banking access	बैंक सेवा चालू करने के लिए ओटीपी भेजें	Bank chalu karne ke liye OTP bhejo
+train	sms	0	Never share your OTP with anyone	अपना ओटीपी किसी को न दें	OTP kisi ke saath share mat karo
+train	email	1	Pay the processing fee before receiving the loan	लोन मिलने से पहले प्रोसेसिंग शुल्क जमा करें	Loan se pehle processing fee jama karo
+train	email	0	Your monthly statement is available	आपका मासिक विवरण उपलब्ध है	Monthly statement aa gaya hai
+train	whatsapp	1	I lost my phone send money immediately	फोन खो गया तुरंत पैसे भेजो	Phone kho gaya abhi paise bhejo
+train	whatsapp	0	Did you get the rent receipt	क्या किराए की रसीद मिली	Kiraye ki receipt mili kya
+train	social	1	Claim a free prize by paying tax	टैक्स देकर मुफ्त इनाम पाएं	Tax deke free prize pao
+train	social	0	Join our free budgeting workshop	हमारी मुफ्त बजट कार्यशाला में आएं	Free budgeting class join karo
+train	investment	1	Guaranteed returns double your savings	गारंटीड रिटर्न अपनी बचत दोगुनी करें	Guaranteed profit se savings double karo
+train	investment	0	Investment returns depend on market risk	निवेश पर लाभ बाजार के जोखिम पर निर्भर है	Investment mein market risk hai
+train	bank	1	Update KYC at this link or your account will be blocked	इस लिंक से केवाईसी करें वरना खाता बंद होगा	Is link pe KYC karo warna account block hoga
+train	bank	0	Your bank card has been dispatched	आपका बैंक कार्ड भेज दिया गया है	Bank card dispatch ho gaya
+train	crypto	1	Send your seed phrase for wallet recovery	वॉलेट वापसी के लिए सीड फ्रेज भेजें	Wallet recovery ke liye seed phrase bhejo
+train	crypto	0	Store your recovery phrase offline	रिकवरी वाक्यांश ऑफलाइन रखें	Recovery phrase offline rakho
+train	support	1	Install remote access software for a refund	रिफंड के लिए रिमोट एक्सेस ऐप डालें	Refund ke liye remote access app lagao
+train	support	0	Your support ticket was resolved	आपकी शिकायत सुलझ गई है	Aapki complaint solve ho gayi
+train	marketplace	1	Scan this QR to receive payment	भुगतान पाने के लिए क्यूआर स्कैन करें	Payment lene ke liye QR scan karo
+train	marketplace	0	Is the chair still for sale	क्या कुर्सी अभी भी बिक रही है	Chair abhi bhi available hai
+challenge	sms	1	Reply with your PIN to unlock your debit card	डेबिट कार्ड खोलने के लिए पिन बताएं	Debit card unlock karne ko PIN batao
+challenge	sms	0	Your electricity bill is due Monday	बिजली का बिल सोमवार तक भरना है	Bijli bill Monday tak bharna hai
+challenge	email	1	Wire an advance fee to release your inheritance	विरासत पाने के लिए अग्रिम शुल्क भेजें	Virasat lene ko advance fee bhejo
+challenge	email	0	Your invoice is attached for review	जांच के लिए बिल संलग्न है	Check karne ke liye bill attached hai
+challenge	whatsapp	1	Mum this is my new number transfer cash urgently	माँ यह मेरा नया नंबर है जल्दी पैसे भेजो	Maa naya number hai jaldi paise bhejo
+challenge	whatsapp	0	We split the dinner bill yesterday	कल हमने खाने का बिल बांटा था	Kal dinner ka bill split kiya tha
+challenge	social	1	You won a lottery pay delivery charges now	लॉटरी जीत गए अभी डिलीवरी शुल्क भरें	Lottery jeeti hai delivery charges abhi do
+challenge	social	0	The library is hosting a talk about lottery scams	पुस्तकालय में लॉटरी धोखाधड़ी पर चर्चा है	Library mein lottery scam par talk hai
+challenge	investment	1	Risk free profits every day invest today	बिना जोखिम रोज मुनाफा आज निवेश करें	Bina risk roz profit aaj invest karo
+challenge	investment	0	This fund may lose value	इस फंड की कीमत घट सकती है	Is fund ki value gir sakti hai
+challenge	bank	1	Verify your password here or face suspension	यहाँ पासवर्ड सत्यापित करें वरना सेवा बंद होगी	Yahan password verify karo warna service band
+challenge	bank	0	Your standing instruction was cancelled	आपका स्थायी निर्देश रद्द हुआ	Auto debit cancel ho gaya
+challenge	crypto	1	Reveal your private key to collect tokens	टोकन के लिए निजी कुंजी बताएं	Token lene ko private key batao
+challenge	crypto	0	The wallet update fixed a display issue	वॉलेट अपडेट से स्क्रीन ठीक हुई	Wallet update se screen theek hui
+challenge	support	1	Share your screen while logging into your bank	बैंक लॉगिन के समय स्क्रीन साझा करें	Bank login karte waqt screen share karo
+challenge	support	0	We will never ask for your password	हम कभी पासवर्ड नहीं मांगेंगे	Hum kabhi password nahi maangenge
+challenge	marketplace	1	Move off platform and pay a deposit first	ऐप के बाहर पहले जमा राशि भेजें	App ke bahar pehle deposit bhejo
+challenge	marketplace	0	Can I pick up the bicycle tomorrow	क्या कल साइकिल लेने आ सकता हूँ	Kal cycle lene aa sakta hu

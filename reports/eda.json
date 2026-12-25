@@ -1,0 +1,107 @@
+{
+  "available": 81437,
+  "raw": 89467,
+  "raw_sources": {
+    "Smishing_Dataset": 69418,
+    "UCI_SMS_Spam": 5154,
+    "Synthetic_Tier_C": 3720,
+    "Kaggle_Hindi_Merged": 4567,
+    "ysangam/Indian_Cyber_Scam_Hinglish": 743,
+    "Benchmark_Ground_Truth": 45,
+    "Indian_Telecom_SMS": 2033,
+    "bolewara": 3787
+  },
+  "conflicting_keys": 21,
+  "usable": 40000,
+  "train": {
+    "n": 24000,
+    "labels": {
+      "1": 8650,
+      "0": 15350
+    },
+    "languages": {
+      "en": 19969,
+      "hinglish": 923,
+      "hi": 3051,
+      "unknown": 57
+    },
+    "sources": {
+      "Smishing_Dataset": 18243,
+      "Kaggle_Hindi_Merged": 2756,
+      "Indian_Telecom_SMS": 537,
+      "UCI_SMS_Spam": 1365,
+      "ysangam/Indian_Cyber_Scam_Hinglish": 408,
+      "Synthetic_Tier_C": 568,
+      "authored": 54,
+      "bolewara": 57,
+      "Benchmark_Ground_Truth": 12
+    },
+    "median_chars": 88.0,
+    "p95_chars": 199.0
+  },
+  "validation": {
+    "n": 8000,
+    "labels": {
+      "0": 5238,
+      "1": 2762
+    },
+    "languages": {
+      "en": 6878,
+      "hinglish": 208,
+      "hi": 903,
+      "unknown": 11
+    },
+    "sources": {
+      "UCI_SMS_Spam": 440,
+      "Smishing_Dataset": 6300,
+      "Kaggle_Hindi_Merged": 900,
+      "Indian_Telecom_SMS": 191,
+      "ysangam/Indian_Cyber_Scam_Hinglish": 149,
+      "bolewara": 11,
+      "Benchmark_Ground_Truth": 9
+    },
+    "median_chars": 84.0,
+    "p95_chars": 195.0
+  },
+  "test": {
+    "n": 7946,
+    "labels": {
+      "0": 5203,
+      "1": 2743
+    },
+    "languages": {
+      "hi": 913,
+      "en": 6779,
+      "hinglish": 235,
+      "unknown": 19
+    },
+    "sources": {
+      "Kaggle_Hindi_Merged": 909,
+      "Smishing_Dataset": 6211,
+      "UCI_SMS_Spam": 458,
+      "ysangam/Indian_Cyber_Scam_Hinglish": 165,
+      "Indian_Telecom_SMS": 173,
+      "bolewara": 19,
+      "Benchmark_Ground_Truth": 11
+    },
+    "median_chars": 84.0,
+    "p95_chars": 201.0
+  },
+  "challenge": {
+    "n": 54,
+    "labels": {
+      "1": 27,
+      "0": 27
+    },
+    "languages": {
+      "en": 18,
+      "hi": 18,
+      "hinglish": 18
+    },
+    "sources": {
+      "authored": 54
+    },
+    "median_chars": 35.0,
+    "p95_chars": 46.349999999999994
+  }
+}
